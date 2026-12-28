@@ -1,8 +1,6 @@
 # Docker and Linux troubleshooting lab
 
-Six short drills: break something on purpose, find the cause from the evidence, fix it, and prove it’s fixed. Allow about 90 minutes. If time is short, do drills 1, 3 and 5.
-
-Use your practice VM, not the servers running Fleet, Immich or TAK. Take a VMware snapshot first.
+Six short drills: break something on purpose, find the cause from the evidence, fix it, and prove it’s fixed. Allow about 90 minutes.
 
 **For every drill:** read the symptom and guess the cause *before* you run the commands under “Find it.” Then fill in the log at the end.
 
