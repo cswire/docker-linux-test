@@ -1,6 +1,6 @@
 # Docker and Linux troubleshooting lab
 
-Six short drills: break something on purpose, find the cause from the evidence, fix it, and prove it’s fixed. Allow about 90 minutes.
+Six short drills: break something on purpose, find the cause from the evidence, fix it, and prove it’s fixed.
 
 **For every drill:** read the symptom and guess the cause *before* you run the commands under “Find it.” Then fill in the log at the end.
 
